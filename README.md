@@ -111,9 +111,9 @@ Fixed-point C++20 orderbook engine (`std::vector<PriceLevel>`, zero steady-state
 Benchmarked at **56.39M ops/sec** (**17.00 ns** p50) for in-place level updates and **13.53M ops/sec** AVX2 batch VWAP; verified with **133** passing Python tests, C++20 unit assertions, Vite build (`1,578` modules), and GitHub Actions CI.
 **Stack:** `C++20` · `Python` · `FastAPI` · `ClickHouse` · `SQLite WAL` · `React 19` · `Web Workers` · `Docker Compose`
 
-### 2. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://ticket-booking-api-jvic.onrender.com/health)
+### 2. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [Live API](https://ticket-booking-api-jvic.onrender.com/health)
 High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
-Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Render cloud health API.
+Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
 **Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
 
 ### 3. [AegisOps — Autonomous AIOps & Self-Healing Kubernetes Control Plane](https://github.com/shatwiks/AegisOps)
@@ -128,7 +128,7 @@ Benchmarked at **100.0% retrieval precision** and **1.0000 MRR** (+32.59% lift) 
 
 ### 5. [PayGuard AI — Agentic Payment Dispute Triage & Regulatory RAG Engine](https://github.com/shatwiks/PayGuard-AI-Agentic-Payment-Triage-RAG-Engine)
 Autonomous payment dispute triage platform combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF (`k=60`) regulatory RAG.
-Verified across 20 test modules with **178/178** passing backend tests (**207** total cases / **181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), and 8/8 Playwright E2E checks.
+Verified across 20 test modules (`27,811` source lines, `18` API routes, `6` Alembic migrations) with **207** test cases (**181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), and **8/8** Playwright E2E checks.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker`
 
 ### 6. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
@@ -155,6 +155,7 @@ Backed by an automated GitHub Actions CI pipeline running Prisma schema migratio
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
+
 ---
 
 ## 🏆 Hackathons & Achievements
