@@ -136,7 +136,7 @@ Production-deployed multi-vendor beauty retail & booking platform with integer-p
 Verified with **99/99** pytest tests across 16 suites (**62/62** in 3-stage CI with PostgreSQL 16 + Redis 7), **7.3x** faster warm catalog endpoints (`0.30s`), Playwright desktop/mobile E2E checks (`0` errors, `0px` overflow), and live Vercel + Render deployments.
 **Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite` · `Razorpay` · `Playwright` · `Docker`
 
-### 7. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc) • [Live Demo](https://ricozviz.vercel.app)
+### 7. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
 Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.
 Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.
 **Stack:** `DuckDB` · `PostgreSQL` · `FastAPI` · `Python` · `Next.js` · `TypeScript` · `Three.js` · `Playwright` · `Docker`

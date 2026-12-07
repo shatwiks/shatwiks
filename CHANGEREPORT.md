@@ -1,5 +1,22 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2026-12-08 02:07 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in the conversation `scratch/repos` folder (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[README.md](README.md)** *(modified)* — Re-verified `## 📊 Top Skills` measurements and all `10` ranked entries in `## 🚀 Featured Projects` against every repository's Markdown docs and manifests; removed the dead `• [Live Demo](https://ricozviz.vercel.app)` link from `#7 RicozViz` after verifying `https://ricozviz.vercel.app` returns HTTP `404` (`DEPLOYMENT_NOT_FOUND`), while keeping all other sections and formatting unchanged.
+- **[profile/projects-state.json](profile/projects-state.json)** *(modified)* — Set `ric0fc.live_demo_url` to `null` to match `README.md` and synced `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` SHA to its latest non-bot commit (`d07505e3f379fccaa94e0613d74e9dece8959331`) after its `2026-12-07 07:31 UTC` `[skip ci]` metrics-timestamp commit (`2364af3`).
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` stale local clones, `0` new repos, `0` deleted repos).
+- **Top Skills & Doc Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`173,930` tracked non-blank lines; `Python`: `84,291` / `48.5%` / `6 repos`, `TypeScript`: `69,227` / `39.8%` / `9 repos`, `JavaScript`: `10,868` / `6.2%` / `6 repos`, `CSS`: `6,903` / `4.0%` / `10 repos`, `C++20`: `1,322` / `0.8%` / `1 repo`, `SQL`: `1,187` / `0.7%` / `8 repos`, `HTML`: `132` / `5 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`), confirming exact parity with `README.md`. Checked live endpoints (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`, `https://glamgo-backend-lqn6.onrender.com/docs` -> `404` on uvicorn with docs disabled, `https://ticket-booking-api-jvic.onrender.com/health` -> timed out, `https://ricozviz.vercel.app` -> `404 DEPLOYMENT_NOT_FOUND`).
+- **Git Diff, Rebase & Push:** Verified `git diff -- README.md` modifies only `#7 RicozViz` inside `## 🚀 Featured Projects`, validated `profile/projects-state.json` JSON syntax, committed cleanly, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2026-12-07 02:08 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
 
 ### Objective

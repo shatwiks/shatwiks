@@ -4,7 +4,7 @@
     "Bastion-hybrid-rag": "7befeab28a460ad01c6ae8150745401c8e19fc77",
     "Glamgo": "000acf626e766020e8168d5f22757ba1bfd504b6",
     "Medicine-Link": "c2b6d7438352f213318aabd673fc61ce330eb231",
-    "PayGuard-AI-Agentic-Payment-Triage-RAG-Engine": "ab07716d444134fb55aaf79095929be2bbcd5481",
+    "PayGuard-AI-Agentic-Payment-Triage-RAG-Engine": "d07505e3f379fccaa94e0613d74e9dece8959331",
     "Real-Time-Commerce-and-Web-Application-Platform": "f60c927ffccc25e12a229f272a7acde0016edc92",
     "StockPulse-Multi-Tenant-Inventory-Order-Engine": "656119772c4bf4a9ea17e6afeca9db8f0d16ebcb",
     "distributed-flash-sale-engine": "5048216e0d3bc872b92d9d7f0608caf6c410efca",
@@ -127,7 +127,7 @@
     "ric0fc": {
       "repo": "ric0fc",
       "title": "RicozViz \u2014 Enterprise BI & Analytical Exploration Platform",
-      "live_demo_url": "https://ricozviz.vercel.app",
+      "live_demo_url": null,
       "api_docs_url": null,
       "line1": "Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.",
       "line2": "Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.",
