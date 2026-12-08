@@ -106,7 +106,7 @@ SQL         █░░░░░░░░░░░░░░░░░░░░░�
 
 *All 10 built projects across distributed systems, applied AI, cloud-native infrastructure, and full-stack engineering — ranked by systems depth and recruiter impact.*
 
-### 1. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [Live API](https://ticket-booking-api-jvic.onrender.com/health)
+### 1. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [API Docs](https://ticket-booking-api-jvic.onrender.com/health)
 High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
 Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
 **Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
@@ -131,20 +131,20 @@ Autonomous payment dispute triage platform combining a strictly read-only 5-tool
 Verified across 20 test modules (`27,811` source lines, `18` API routes, `6` Alembic migrations) with **207** test cases (**181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), and **8/8** Playwright E2E checks.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker`
 
-### 6. [GlamGo — Beauty Retail Marketplace & Instant Booking Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
+### 6. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
+B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
+Verified with automated 10-thread parallel stress tests (`0` negative-stock drift), GitHub Actions CI with ephemeral PostgreSQL migrations, and an AST accessibility audit certifying **100% WCAG 2.1 AA** compliance across 19 UI components.
+**Stack:** `TypeScript` · `Next.js 16` · `React 19` · `Express` · `PostgreSQL 16` · `Prisma` · `Three.js` · `Docker Compose`
+
+### 7. [GlamGo — Beauty Retail Marketplace & Instant Booking Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
 Production-deployed multi-vendor beauty retail & booking platform with integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, multi-city Haversine radius discovery, 4-digit arrival OTPs, and row-locked wallet credits.
 Verified with **99/99** pytest tests across 16 suites (**62/62** in 3-stage CI with PostgreSQL 16 + Redis 7), **7.3x** faster warm catalog endpoints (`0.30s`), Playwright desktop/mobile E2E checks (`0` errors, `0px` overflow), and live Vercel + Render deployments.
 **Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite` · `Razorpay` · `Playwright` · `Docker`
 
-### 7. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
+### 8. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
 Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.
 Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.
 **Stack:** `DuckDB` · `PostgreSQL` · `FastAPI` · `Python` · `Next.js` · `TypeScript` · `Three.js` · `Playwright` · `Docker`
-
-### 8. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
-B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
-Verified with automated 10-thread parallel stress tests (`0` negative-stock drift), GitHub Actions CI with ephemeral PostgreSQL migrations, and an AST accessibility audit certifying **100% WCAG 2.1 AA** compliance across 19 UI components.
-**Stack:** `TypeScript` · `Next.js 16` · `React 19` · `Express` · `PostgreSQL 16` · `Prisma` · `Three.js` · `Docker Compose`
 
 ### 9. [OrderFlow — Multi-Restaurant Commerce & Real-Time Fulfillment Engine](https://github.com/shatwiks/Real-Time-Commerce-and-Web-Application-Platform)
 Multi-restaurant ordering and kitchen fulfillment platform enforcing database-authoritative billing transactions, SHA-256 step-up 2FA OTP with atomic 3-attempt burn, and room-scoped Socket.io updates (`order:<id>`, `restaurant:<id>`).
@@ -155,7 +155,6 @@ Backed by an automated GitHub Actions CI pipeline running Prisma schema migratio
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
-
 ---
 
 ## 🏆 Hackathons & Achievements
