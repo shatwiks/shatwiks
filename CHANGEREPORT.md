@@ -1,5 +1,21 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2026-12-10 18:10 IST — Full `github-profile-update` Pass (`README.md`)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in the conversation `scratch/repos` folder (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, verify and update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[README.md](README.md)** *(modified)* — Re-verified `## 📊 Top Skills` measurements and all `10` ranked entries in `## 🚀 Featured Projects` against every repository's Markdown docs and manifests (confirming all metrics, test counts, stacks, and `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine`'s `2026-12-09 23:17 UTC` `docs/PROJECT_METRICS.md` refresh); restored the blank separator line before `---` after `#10 MedicineLink` so its `**Stack:**` line does not parse as a Setext heading, while keeping all other sections unchanged.
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` stale local clones, `0` new repos, `0` deleted repos).
+- **Top Skills & Doc Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`173,930` tracked non-blank lines; `Python`: `84,291` / `48.5%` / `6 repos`, `TypeScript`: `69,227` / `39.8%` / `9 repos`, `JavaScript`: `10,868` / `6.2%` / `6 repos`, `CSS`: `6,903` / `4.0%` / `10 repos`, `C++20`: `1,322` / `0.8%` / `1 repo`, `SQL`: `1,187` / `0.7%` / `8 repos`, `HTML`: `132` / `5 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`), confirming exact parity with `README.md`. Verified Markdown docs across all 10 repos and checked live endpoints (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`, Render free-tier endpoints timed out on 15s cold-start probe).
+- **Git Diff, Rebase & Push:** Verified `git diff -- README.md` touches only the trailing blank line of `## 🚀 Featured Projects`, committed cleanly, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2026-12-09 02:06 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
 
 ### Objective
