@@ -123,7 +123,7 @@ Verified with **65/65** pytest tests (unit, live K8s/DB integration, Playwright 
 
 ### 4. [PayGuard AI — Agentic Payment Dispute Triage & Regulatory RAG Engine](https://github.com/shatwiks/PayGuard-AI-Agentic-Payment-Triage-RAG-Engine)
 Autonomous payment dispute triage platform combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF (`k=60`) regulatory RAG.
-Verified across 20 test modules with **178/178 passing tests** (**207** test cases, **181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), and Next.js 16 + React 19 UI integration.
+Verified with **207** test cases across 20 modules (**181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), **8/8** Playwright E2E checks, and **18** FastAPI routes across **6** Alembic migrations.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker Compose`
 
 ### 5. [Bastion — Zero-Leak Multi-Tenant Hybrid RAG Engine](https://github.com/shatwiks/Bastion-hybrid-rag)
@@ -155,6 +155,7 @@ Backed by an automated GitHub Actions CI pipeline running Prisma schema migratio
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
+
 ---
 
 ## 🏆 Hackathons & Achievements

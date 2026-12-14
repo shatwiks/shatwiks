@@ -75,7 +75,7 @@
       "live_demo_url": null,
       "api_docs_url": null,
       "line1": "Autonomous payment dispute triage platform combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF (`k=60`) regulatory RAG.",
-      "line2": "Verified across 20 test modules with **178/178 passing tests** (**207** test cases, **181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), and Next.js 16 + React 19 UI integration.",
+      "line2": "Verified with **207** test cases across 20 modules (**181/181** audited pass), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), **8/8** Playwright E2E checks, and **18** FastAPI routes across **6** Alembic migrations.",
       "stack": [
         "Python 3.11+",
         "FastAPI",
