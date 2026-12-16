@@ -127,19 +127,19 @@ Benchmarked at **100.0% retrieval precision** and **1.0000 MRR** (+32.59% lift) 
 **Stack:** `Python 3.12` · `FastAPI` · `PostgreSQL 17` · `pgvector` · `Redis 8` · `Next.js 16` · `React 19` · `Ragas` · `Docker`
 
 ### 5. [PayGuard AI — Agentic Payment Dispute Triage & Regulatory RAG Engine](https://github.com/shatwiks/PayGuard-AI-Agentic-Payment-Triage-RAG-Engine)
-Autonomous payment dispute triage platform combining read-only tool orchestration, gateway-timeout non-mutation guards, PII sanitization, and hybrid `pgvector` HNSW + lexical full-text RRF search for chargebacks and regulatory compliance.
-Hardened across 20 backend modules with **178/178 passing tests** (**207 test cases / 181 audited pass**), Next.js 16 Turbopack with React 19, strict multi-tenant isolation, and zero regressions.
+Autonomous payment exception triage platform executing read-only tool orchestration, gateway-timeout non-mutation guards, PII redaction, and hybrid `pgvector` HNSW + lexical full-text RRF search for dispute handling and regulatory compliance.
+Hardened across 20 backend modules with **178/178 passing tests** in 93.93s (**207 test cases / 181 audited pass**), Next.js 16 Turbopack with React 19, strict multi-tenant schema isolation, and zero audit regressions.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker Compose`
 
-### 6. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
-B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
-Verified with automated 10-thread parallel stress tests (`0` negative-stock drift), GitHub Actions CI with ephemeral PostgreSQL migrations, and an AST accessibility audit certifying **100% WCAG 2.1 AA** compliance across 19 UI components.
-**Stack:** `TypeScript` · `Next.js 16` · `React 19` · `Express` · `PostgreSQL 16` · `Prisma` · `Three.js` · `Docker Compose`
-
-### 7. [GlamGo — Beauty Retail Marketplace & Instant Booking Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
+### 6. [GlamGo — Beauty Retail Marketplace & Instant Booking Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
 Production-deployed multi-vendor beauty retail & booking platform with integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, multi-city Haversine radius discovery, 4-digit arrival OTPs, and row-locked wallet credits.
 Verified with **99/99** pytest tests across 16 suites (**62/62** in 3-stage CI with PostgreSQL 16 + Redis 7), **7.3x** faster warm catalog endpoints (`0.30s`), Playwright desktop/mobile E2E checks (`0` errors, `0px` overflow), and live Vercel + Render deployments.
 **Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite` · `Razorpay` · `Playwright` · `Docker`
+
+### 7. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
+B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
+Verified with automated 10-thread parallel stress tests (`0` negative-stock drift), GitHub Actions CI with ephemeral PostgreSQL migrations, and an AST accessibility audit certifying **100% WCAG 2.1 AA** compliance across 19 UI components.
+**Stack:** `TypeScript` · `Next.js 16` · `React 19` · `Express` · `PostgreSQL 16` · `Prisma` · `Three.js` · `Docker Compose`
 
 ### 8. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
 Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.
