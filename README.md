@@ -106,15 +106,15 @@ SQL         █░░░░░░░░░░░░░░░░░░░░░�
 
 *All 10 built projects across distributed systems, applied AI, cloud-native infrastructure, and full-stack engineering — ranked by systems depth and recruiter impact.*
 
-### 1. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [API Docs](https://ticket-booking-api-jvic.onrender.com/health)
-High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
-Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
-**Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
-
-### 2. [PolyPulse — Cross-Venue Prediction-Market Orderbook & Markout Pipeline](https://github.com/shatwiks/polypulse)
+### 1. [PolyPulse — Cross-Venue Prediction-Market Orderbook & Markout Pipeline](https://github.com/shatwiks/polypulse)
 Fixed-point C++20 orderbook engine (`std::vector<PriceLevel>`, zero steady-state heap allocations) paired with Python AsyncIO Polymarket/Kalshi/Polygon ingestion, SQLite WAL journaling, ClickHouse `LEFT ASOF JOIN` 5s/30s/60s markouts, and official fee-schedule arbitrage scanning.
 Benchmarked at **56.39M ops/sec** (**17.00 ns** p50) for in-place level updates and **13.53M ops/sec** AVX2 batch VWAP; verified with **133** passing Python tests, C++20 unit assertions, Vite build (`1,578` modules), and GitHub Actions CI.
 **Stack:** `C++20` · `Python` · `FastAPI` · `ClickHouse` · `SQLite WAL` · `React 19` · `Web Workers` · `Docker Compose`
+
+### 2. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [API Docs](https://ticket-booking-api-jvic.onrender.com/health)
+High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
+Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
+**Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
 
 ### 3. [AegisOps — Autonomous AIOps & Self-Healing Kubernetes Control Plane](https://github.com/shatwiks/AegisOps)
 Locally runnable AIOps control plane and Kubernetes operator that scrubs PII fail-closed (`1.00` precision/recall), maps CMDB blast radius, retrieves runbooks via `pgvector` + Ollama hybrid RAG, and enforces Keycloak OIDC + TOTP MFA approval or deterministic refusal before proving 60s of unbroken recovery.
