@@ -4,7 +4,7 @@
     "Bastion-hybrid-rag": "7befeab28a460ad01c6ae8150745401c8e19fc77",
     "Glamgo": "000acf626e766020e8168d5f22757ba1bfd504b6",
     "Medicine-Link": "c2b6d7438352f213318aabd673fc61ce330eb231",
-    "PayGuard-AI-Agentic-Payment-Triage-RAG-Engine": "3fe10c5beca72cc9be9ac4efca329088a8918d80",
+    "PayGuard-AI-Agentic-Payment-Triage-RAG-Engine": "972d5462d9bea782b81c96156da4732eee429d08",
     "Real-Time-Commerce-and-Web-Application-Platform": "f60c927ffccc25e12a229f272a7acde0016edc92",
     "StockPulse-Multi-Tenant-Inventory-Order-Engine": "656119772c4bf4a9ea17e6afeca9db8f0d16ebcb",
     "distributed-flash-sale-engine": "5048216e0d3bc872b92d9d7f0608caf6c410efca",
@@ -12,24 +12,6 @@
     "ric0fc": "0fb25b3da141e578c88a9a06a3a0a31617dfda00"
   },
   "entries": {
-    "polypulse": {
-      "repo": "polypulse",
-      "title": "PolyPulse \u2014 Cross-Venue Prediction-Market Orderbook & Markout Pipeline",
-      "live_demo_url": null,
-      "api_docs_url": null,
-      "line1": "Fixed-point C++20 orderbook engine (`std::vector<PriceLevel>`, zero steady-state heap allocations) paired with Python AsyncIO Polymarket/Kalshi/Polygon ingestion, SQLite WAL journaling, ClickHouse `LEFT ASOF JOIN` 5s/30s/60s markouts, and official fee-schedule arbitrage scanning.",
-      "line2": "Benchmarked at **56.39M ops/sec** (**17.00 ns** p50) for in-place level updates and **13.53M ops/sec** AVX2 batch VWAP; verified with **133** passing Python tests, C++20 unit assertions, Vite build (`1,578` modules), and GitHub Actions CI.",
-      "stack": [
-        "C++20",
-        "Python",
-        "FastAPI",
-        "ClickHouse",
-        "SQLite WAL",
-        "React 19",
-        "Web Workers",
-        "Docker Compose"
-      ]
-    },
     "distributed-flash-sale-engine": {
       "repo": "distributed-flash-sale-engine",
       "title": "Distributed Flash-Sale Engine \u2014 High-Throughput Ticket Booking Architecture",
@@ -47,6 +29,24 @@
         "AWS ECS",
         "Terraform",
         "k6"
+      ]
+    },
+    "polypulse": {
+      "repo": "polypulse",
+      "title": "PolyPulse \u2014 Cross-Venue Prediction-Market Orderbook & Markout Pipeline",
+      "live_demo_url": null,
+      "api_docs_url": null,
+      "line1": "Fixed-point C++20 orderbook engine (`std::vector<PriceLevel>`, zero steady-state heap allocations) paired with Python AsyncIO Polymarket/Kalshi/Polygon ingestion, SQLite WAL journaling, ClickHouse `LEFT ASOF JOIN` 5s/30s/60s markouts, and official fee-schedule arbitrage scanning.",
+      "line2": "Benchmarked at **56.39M ops/sec** (**17.00 ns** p50) for in-place level updates and **13.53M ops/sec** AVX2 batch VWAP; verified with **133** passing Python tests, C++20 unit assertions, Vite build (`1,578` modules), and GitHub Actions CI.",
+      "stack": [
+        "C++20",
+        "Python",
+        "FastAPI",
+        "ClickHouse",
+        "SQLite WAL",
+        "React 19",
+        "Web Workers",
+        "Docker Compose"
       ]
     },
     "AegisOps": {
@@ -142,25 +142,6 @@
         "Docker Compose"
       ]
     },
-    "ric0fc": {
-      "repo": "ric0fc",
-      "title": "RicozViz \u2014 Enterprise BI & Analytical Exploration Platform",
-      "live_demo_url": null,
-      "api_docs_url": null,
-      "line1": "Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.",
-      "line2": "Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.",
-      "stack": [
-        "DuckDB",
-        "PostgreSQL",
-        "FastAPI",
-        "Python",
-        "Next.js",
-        "TypeScript",
-        "Three.js",
-        "Playwright",
-        "Docker"
-      ]
-    },
     "Real-Time-Commerce-and-Web-Application-Platform": {
       "repo": "Real-Time-Commerce-and-Web-Application-Platform",
       "title": "OrderFlow \u2014 Multi-Restaurant Commerce & Real-Time Fulfillment Engine",
@@ -177,6 +158,25 @@
         "Prisma",
         "PostgreSQL 15",
         "Vitest",
+        "Docker"
+      ]
+    },
+    "ric0fc": {
+      "repo": "ric0fc",
+      "title": "RicozViz \u2014 Enterprise BI & Analytical Exploration Platform",
+      "live_demo_url": null,
+      "api_docs_url": null,
+      "line1": "Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.",
+      "line2": "Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.",
+      "stack": [
+        "DuckDB",
+        "PostgreSQL",
+        "FastAPI",
+        "Python",
+        "Next.js",
+        "TypeScript",
+        "Three.js",
+        "Playwright",
         "Docker"
       ]
     },
