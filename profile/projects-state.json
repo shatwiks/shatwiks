@@ -2,7 +2,7 @@
   "shas": {
     "AegisOps": "e95e553aef1e5116eee70a68fb63f08b967e7145",
     "Bastion-hybrid-rag": "7befeab28a460ad01c6ae8150745401c8e19fc77",
-    "Glamgo": "000acf626e766020e8168d5f22757ba1bfd504b6",
+    "Glamgo": "a5d8ea1756693ea0d217745e33e32b145c7ab7fd",
     "Medicine-Link": "c2b6d7438352f213318aabd673fc61ce330eb231",
     "PayGuard-AI-Agentic-Payment-Triage-RAG-Engine": "bc842e2310f54275d15b37168f40526cdf9a342f",
     "Real-Time-Commerce-and-Web-Application-Platform": "f60c927ffccc25e12a229f272a7acde0016edc92",
@@ -108,17 +108,18 @@
     },
     "Glamgo": {
       "repo": "Glamgo",
-      "title": "GlamGo \u2014 Beauty Retail Marketplace & Instant Booking Platform",
+      "title": "GlamGo \u2014 Beauty Retail Marketplace, Instant Booking & Mobile Platform",
       "live_demo_url": "https://glamgo-ricoz.vercel.app/",
       "api_docs_url": "https://glamgo-backend-lqn6.onrender.com/docs",
-      "line1": "Production-deployed multi-vendor beauty retail & booking platform with integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, multi-city Haversine radius discovery, 4-digit arrival OTPs, and row-locked wallet credits.",
-      "line2": "Verified with **99/99** pytest tests across 16 suites (**62/62** in 3-stage CI with PostgreSQL 16 + Redis 7), **7.3x** faster warm catalog endpoints (`0.30s`), Playwright desktop/mobile E2E checks (`0` errors, `0px` overflow), and live Vercel + Render deployments.",
+      "line1": "Production multi-vendor beauty marketplace and Capacitor 8 Android/iOS app featuring integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, multi-city Haversine salon discovery, a catalog-grounded Gemini Flash Lite AI Concierge, and RBAC Admin Command Centre.",
+      "line2": "Verified with **62** CI pytest tests across 16 suites (**48/48** backend + **11/11** mobile/UI unit tests), **7.3x** faster warm catalog APIs (`0.30s`), Playwright desktop/mobile E2E checks (`0` errors, `0px` overflow), 10-min keep-alive cron, and live Vercel + Render deployments.",
       "stack": [
         "Python",
         "FastAPI",
         "PostgreSQL 16",
         "Redis 7",
-        "Vite",
+        "Vite 7",
+        "Capacitor 8",
         "Razorpay",
         "Playwright",
         "Docker"

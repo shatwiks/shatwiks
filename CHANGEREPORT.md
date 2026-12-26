@@ -1,5 +1,22 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2026-12-27 02:05 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in `scratch/repos` (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[README.md](README.md)** *(modified)* — Refreshed `## 📊 Top Skills` from `scripts/update_readme.py` (`191k+` tracked non-blank lines across `10` public project repos, reflecting `Glamgo` growth on `release/54ba3db`); updated `#6 GlamGo` in `## 🚀 Featured Projects` with Capacitor 8 Android/iOS packaging, catalog-grounded Gemini Flash Lite AI Concierge, RBAC Admin Command Centre, 10-min keep-alive cron, and verified test counts (`62` CI pytest tests across 16 suites, `48/48` `backend/tests`, `11/11` Node mobile/UI unit tests); restored the blank separator line after `#10 MedicineLink` before `---`, while keeping all other sections unchanged.
+- **[profile/projects-state.json](profile/projects-state.json)** *(modified)* — Updated `Glamgo` SHA from `000acf626e766020e8168d5f22757ba1bfd504b6` to `a5d8ea1756693ea0d217745e32b145c7ab7fd` (39 commits on `release/54ba3db` through `2026-12-26 22:15:14 +0530`) and synced its `entries` record to match `README.md`.
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` new repos, `0` deleted repos). Identified `39` new human commits on `Glamgo` (`release/54ba3db`) up to `a5d8ea1`, and `3` `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes on `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` (`6b7f43e`, `f4549db`, `6ef86f6` with unchanged metrics: `27,811` source lines, `20` test files, `207` test cases, `18` API route handlers, `6` Alembic migrations); all other `8` project repos matched their recorded SHAs in `profile/projects-state.json`.
+- **Top Skills & Doc Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`191,053` tracked non-blank lines; `Python`: `89,662` / `46.9%` / `6 repos`, `TypeScript`: `69,227` / `36.2%` / `9 repos`, `CSS`: `15,723` / `8.2%` / `10 repos`, `JavaScript`: `13,806` / `7.2%` / `6 repos`, `C++20`: `1,322` / `0.7%` / `1 repo`, `SQL`: `1,187` / `0.6%` / `8 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`). Probed live deployments (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`, `https://glamgo-backend-lqn6.onrender.com/health/live` -> `200`).
+- **Git Rebase & Push:** Validated `profile/projects-state.json` JSON syntax, committed `README.md`, `profile/projects-state.json`, and `CHANGEREPORT.md` cleanly on `main`, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2026-12-26 02:05 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
 
 ### Objective
