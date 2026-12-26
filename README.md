@@ -141,21 +141,20 @@ B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` d
 Verified with automated 10-thread parallel stress tests (`0` negative-stock drift), GitHub Actions CI with ephemeral PostgreSQL migrations, and an AST accessibility audit certifying **100% WCAG 2.1 AA** compliance across 19 UI components.
 **Stack:** `TypeScript` · `Next.js 16` · `React 19` · `Express` · `PostgreSQL 16` · `Prisma` · `Three.js` · `Docker Compose`
 
-### 8. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
-Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.
-Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.
-**Stack:** `DuckDB` · `PostgreSQL` · `FastAPI` · `Python` · `Next.js` · `TypeScript` · `Three.js` · `Playwright` · `Docker`
-
-### 9. [OrderFlow — Multi-Restaurant Commerce & Real-Time Fulfillment Engine](https://github.com/shatwiks/Real-Time-Commerce-and-Web-Application-Platform)
+### 8. [OrderFlow — Multi-Restaurant Commerce & Real-Time Fulfillment Engine](https://github.com/shatwiks/Real-Time-Commerce-and-Web-Application-Platform)
 Multi-restaurant ordering and kitchen fulfillment platform enforcing database-authoritative billing transactions, SHA-256 step-up 2FA OTP with atomic 3-attempt burn, and room-scoped Socket.io updates (`order:<id>`, `restaurant:<id>`).
 Backed by an automated GitHub Actions CI pipeline running Prisma schema migrations on PostgreSQL 15, strict TypeScript checks, and Vitest + Supertest security tests.
 **Stack:** `TypeScript` · `Node.js` · `Express` · `React 19` · `Socket.io` · `Prisma` · `PostgreSQL 15` · `Vitest` · `Docker`
+
+### 9. [RicozViz — Enterprise BI & Analytical Exploration Platform](https://github.com/shatwiks/ric0fc)
+Dual-storage SaaS BI platform pairing DuckDB for sub-second analytical file queries with PostgreSQL for multi-tenant transactional metadata, strict server-side RBAC, schema-allowlisted query generation, and 192-bit cryptographic dashboard share tokens.
+Verified with **42/42** security audit tests, **13/13** static architectural checks, **10/10** Playwright security tests, **12/12** E2E pages with zero console/network errors, and live Vercel + Render/Supabase multi-tenant deployment configuration.
+**Stack:** `DuckDB` · `PostgreSQL` · `FastAPI` · `Python` · `Next.js` · `TypeScript` · `Three.js` · `Playwright` · `Docker`
 
 ### 10. [MedicineLink — Surplus Medicine Redistribution Platform](https://github.com/shatwiks/Medicine-Link)
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
-
 ---
 
 ## 🏆 Hackathons & Achievements
