@@ -1,5 +1,22 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2026-12-28 02:04 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in `scratch/repos` (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[README.md](README.md)** *(modified)* — Refreshed `## 📊 Top Skills` from `scripts/update_readme.py` (`193k+` tracked non-blank lines across `10` public project repos, reflecting `Glamgo` growth on `release/54ba3db`); updated `#6 GlamGo` in `## 🚀 Featured Projects` with WhatsApp Cloud API 1-tap login (`X-Hub-Signature-256`), 6-section Specialist/Product Seller onboarding, and latest verified `13/13` pytest pass alongside `62` CI tests / `48/48` backend / `11/11` mobile-UI tests; restored the blank separator line after `#10 MedicineLink` before `---`, while keeping all other sections unchanged.
+- **[profile/projects-state.json](profile/projects-state.json)** *(modified)* — Updated `Glamgo` SHA (`780b272b262752cfba1211f93c3f761f179de3eb` -> `c1ce2d09aef3ef0e00340c7626414b031e2b7929`) and `entries.Glamgo` summary, and synced `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` SHA (`6ef86f6b081ee4552592e90a396917dd89995b24` -> `211feb1a36defeefd1956ecab3c5b7a79e2f4eec`) across its `[skip ci]` metrics refreshes.
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` new repos, `0` deleted repos). Identified `1` new human commit on `Glamgo` (`c1ce2d0` on `release/54ba3db`) and `3` `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes on `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` (`f89fec2`, `73be4b5`, `211feb1`, metrics unchanged: `27,811` source lines, `20` test files, `207` test cases, `18` API routes, `6` Alembic migrations); all other `8` project repos matched their recorded SHAs in `profile/projects-state.json`.
+- **Top Skills & Doc Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`193,271` tracked non-blank lines; `Python`: `91,086` / `47.1%` / `6 repos`, `TypeScript`: `69,227` / `35.8%` / `9 repos`, `CSS`: `15,780` / `8.2%` / `10 repos`, `JavaScript`: `14,543` / `7.5%` / `6 repos`, `C++20`: `1,322` / `0.7%` / `1 repo`, `SQL`: `1,187` / `0.6%` / `8 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`). Probed live deployments (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`; Render free-tier `/health` probes timed out at 10s on cold start).
+- **Git Rebase & Push:** Validated `profile/projects-state.json` JSON syntax, reviewed `git diff`, committed `README.md`, `profile/projects-state.json`, and `CHANGEREPORT.md` cleanly on `main`, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2026-12-27 02:05 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
 
 ### Objective
