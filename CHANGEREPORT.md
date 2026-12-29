@@ -1,5 +1,22 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2026-12-30 02:04 IST — Full `github-profile-update` Pass (`projects-state.json` & `README.md` Verified)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in `scratch/repos` (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, verify/update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[profile/projects-state.json](profile/projects-state.json)** *(modified)* — Synced `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` SHA (`a40b7d02a12de327cdc6bd111ff6b34096e6a22d` -> `8e5bd71de8bc70d03eaccc9b3799720f84f9f4a9`) across its two `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes (`6b55c54`, `8e5bd71`).
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+- *(Verified **[README.md](README.md)** requires no diff: `## 📊 Top Skills` and all `10` ranked entries in `## 🚀 Featured Projects` already match current measured code/manifests and Markdown docs, preserving the blank separator line before `---`.)*
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` new repos, `0` deleted repos). Confirmed `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` had `2` `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes (`6b55c54`, `8e5bd71` through `2026-12-29 16:21 UTC`) with unchanged metrics (`27,811` source lines, `20` test files, `207` test cases, `18` API route handlers, `6` Alembic migrations); all other `9` project repos matched their recorded SHAs in `profile/projects-state.json`.
+- **Top Skills & Doc Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`193,271` tracked non-blank lines; `Python`: `91,086` / `47.1%` / `6 repos`, `TypeScript`: `69,227` / `35.8%` / `9 repos`, `CSS`: `15,780` / `8.2%` / `10 repos`, `JavaScript`: `14,543` / `7.5%` / `6 repos`, `C++20`: `1,322` / `0.7%` / `1 repo`, `SQL`: `1,187` / `0.6%` / `8 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`), confirming exact parity with `README.md`. Probed live Vercel deployments (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`).
+- **Git Rebase & Push:** Validated `profile/projects-state.json` JSON syntax, reviewed `git diff`, committed `profile/projects-state.json` and `CHANGEREPORT.md` cleanly on `main`, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2026-12-29 02:04 IST — Full `github-profile-update` Pass (`projects-state.json` & `README.md` Verified)
 
 ### Objective
