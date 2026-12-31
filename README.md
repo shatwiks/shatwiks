@@ -76,15 +76,15 @@ Computer Science & Engineering undergraduate at **Manipal Institute of Technolog
 
 ## 📊 Top Skills (measured from my repos)
 
-*Measured by non-blank lines of code and how many repos use each tool, across 10 public repositories (193k+ lines).*
+*Measured by non-blank lines of code and how many repos use each tool, across 10 public repositories (194k+ lines).*
 
 **Languages**
 
 ```text
-Python      ███████████████████░░░░░░░░░░░░░░░░░░░░░  47.1%  · 91.1k lines · 6 repos
-TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.8%  · 69.2k lines · 9 repos
-CSS         ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.2%  · 15.8k lines · 10 repos
-JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.5%  · 14.5k lines · 6 repos
+Python      ███████████████████░░░░░░░░░░░░░░░░░░░░░  47.3%  · 91.9k lines · 6 repos
+TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.7%  · 69.2k lines · 9 repos
+CSS         ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.1%  · 15.8k lines · 10 repos
+JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.5%  · 14.6k lines · 6 repos
 C++20       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.7%  ·  1.3k lines · 1 repo
 SQL         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.6%  ·  1.2k lines · 8 repos
 ```
@@ -106,15 +106,15 @@ SQL         █░░░░░░░░░░░░░░░░░░░░░�
 
 *All 10 built projects across distributed systems, applied AI, cloud-native infrastructure, and full-stack engineering — ranked by systems depth and recruiter impact.*
 
-### 1. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [API Docs](https://ticket-booking-api-jvic.onrender.com/health)
-High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
-Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
-**Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
-
-### 2. [PolyPulse — Cross-Venue Prediction-Market Orderbook & Markout Pipeline](https://github.com/shatwiks/polypulse)
+### 1. [PolyPulse — Cross-Venue Prediction-Market Orderbook & Markout Pipeline](https://github.com/shatwiks/polypulse)
 Fixed-point C++20 orderbook engine (`std::vector<PriceLevel>`, zero steady-state heap allocations) paired with Python AsyncIO Polymarket/Kalshi/Polygon ingestion, SQLite WAL journaling, ClickHouse `LEFT ASOF JOIN` 5s/30s/60s markouts, and official fee-schedule arbitrage scanning.
 Benchmarked at **56.39M ops/sec** (**17.00 ns** p50) for in-place level updates and **13.53M ops/sec** AVX2 batch VWAP; verified with **133** passing Python tests, C++20 unit assertions, Vite build (`1,578` modules), and GitHub Actions CI.
 **Stack:** `C++20` · `Python` · `FastAPI` · `ClickHouse` · `SQLite WAL` · `React 19` · `Web Workers` · `Docker Compose`
+
+### 2. [Distributed Flash-Sale Engine — High-Throughput Ticket Booking Architecture](https://github.com/shatwiks/distributed-flash-sale-engine) • [Live Demo](https://distributed-flash-sale-engine.vercel.app/) • [API Docs](https://ticket-booking-api-jvic.onrender.com/health)
+High-concurrency ticketing engine eliminating TOCTOU race conditions and overselling via O(1) Redis Lua atomic reservation gates, Redlock distributed locks, two-phase compensating `INCRBY` saga rollbacks, and AWS ECS Fargate + Terraform IaC.
+Sustains **10,480 req/s** burst traffic (**10,000+ RPS**) with **0.00% overbooking**, **18.5 ms** p95 latency (93.2% lower than 271 ms `SELECT ... FOR UPDATE`), **0.00% HTTP 500** errors vs. 18.4% pool exhaustion, and a live Next.js auditorium UI + Render API.
+**Stack:** `Node.js 20` · `Express` · `TypeScript` · `Next.js 16` · `Redis 7 (Lua)` · `PostgreSQL 16` · `AWS ECS` · `Terraform` · `k6`
 
 ### 3. [AegisOps — Autonomous AIOps & Self-Healing Kubernetes Control Plane](https://github.com/shatwiks/AegisOps)
 Locally runnable AIOps control plane and Kubernetes operator that scrubs PII fail-closed (`1.00` precision/recall), maps CMDB blast radius, retrieves runbooks via `pgvector` + Ollama hybrid RAG, and enforces Keycloak OIDC + TOTP MFA approval or deterministic refusal before proving 60s of unbroken recovery.
@@ -127,14 +127,14 @@ Benchmarked at **100.0% retrieval precision** and **1.0000 MRR** (+32.59% lift) 
 **Stack:** `Python 3.12` · `FastAPI` · `PostgreSQL 17` · `pgvector` · `Redis 8` · `Next.js 16` · `React 19` · `Ragas` · `Docker`
 
 ### 5. [PayGuard AI — Agentic Payment Dispute Triage & Regulatory RAG Engine](https://github.com/shatwiks/PayGuard-AI-Agentic-Payment-Triage-RAG-Engine)
-Autonomous payment dispute triage platform combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF (`k=60`) regulatory RAG.
-Verified with **207** test cases across 20 modules (**181/181** audited pass, **178/178** passing in 93.93s), **40/40** Ollama RAG eval (**100% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), **8/8** Playwright E2E checks, and Next.js 16 + React 19 console.
+Autonomous payment dispute triage engine combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF regulatory RAG.
+Verified with **178/178** passing tests across 20 test modules in 93.93s (**207** total test cases / **181** audited pass), multi-tenant isolation, and a Next.js 16 + React 19 operational console.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker Compose`
 
 ### 6. [GlamGo — Beauty Retail Marketplace, Instant Booking & Mobile Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
-Production multi-vendor beauty marketplace and Capacitor 8 Android/iOS app featuring integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, WhatsApp Cloud API 1-tap login (`X-Hub-Signature-256`), 6-section partner onboarding, a Gemini Flash Lite AI Concierge, and RBAC Admin Command Centre.
-Verified with **62** CI pytest tests across 16 suites (**48/48** backend + **13/13** latest WhatsApp/QA/governance + **11/11** mobile/UI unit tests), **7.3x** faster warm catalog APIs (`0.30s`), Playwright desktop/mobile E2E (`0` errors, `0px` overflow), and live Vercel + Render deployments.
-**Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite 7` · `Capacitor 8` · `Razorpay` · `Playwright` · `Docker`
+Full-stack beauty marketplace unifying salon reservations, doorstep services, and curated retail with server-side pricing validation, integer-paise order splitting, and Razorpay HMAC-SHA256 checkout with multi-vendor escrow payouts.
+Architected with deadlock-safe concurrency double-booking prevention (HTTP 409), server-enforced coupon math (10% capped at ₹300), Redis caching, Playwright E2E suites, and live Vercel storefront + Render API deployments.
+**Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite` · `Razorpay` · `Playwright` · `Docker`
 
 ### 7. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
 B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
@@ -155,7 +155,6 @@ Backed by an automated GitHub Actions CI pipeline running Prisma schema migratio
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
-
 ---
 
 ## 🏆 Hackathons & Achievements
