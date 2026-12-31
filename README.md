@@ -82,9 +82,9 @@ Computer Science & Engineering undergraduate at **Manipal Institute of Technolog
 
 ```text
 Python      ███████████████████░░░░░░░░░░░░░░░░░░░░░  47.3%  · 91.9k lines · 6 repos
-TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.7%  · 69.2k lines · 9 repos
+TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.6%  · 69.2k lines · 9 repos
 CSS         ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.1%  · 15.8k lines · 10 repos
-JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.5%  · 14.6k lines · 6 repos
+JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.6%  · 14.7k lines · 6 repos
 C++20       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.7%  ·  1.3k lines · 1 repo
 SQL         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.6%  ·  1.2k lines · 8 repos
 ```
@@ -127,14 +127,14 @@ Benchmarked at **100.0% retrieval precision** and **1.0000 MRR** (+32.59% lift) 
 **Stack:** `Python 3.12` · `FastAPI` · `PostgreSQL 17` · `pgvector` · `Redis 8` · `Next.js 16` · `React 19` · `Ragas` · `Docker`
 
 ### 5. [PayGuard AI — Agentic Payment Dispute Triage & Regulatory RAG Engine](https://github.com/shatwiks/PayGuard-AI-Agentic-Payment-Triage-RAG-Engine)
-Autonomous payment dispute triage engine combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF regulatory RAG.
-Verified with **178/178** passing tests across 20 test modules in 93.93s (**207** total test cases / **181** audited pass), multi-tenant isolation, and a Next.js 16 + React 19 operational console.
+Autonomous payment dispute triage platform combining a strictly read-only 5-tool `ToolRegistry`, gateway-timeout non-mutation semantics, PII masking, and prompt-injection defense with hybrid `pgvector` HNSW + GIN `tsvector` RRF (`k=60`) regulatory RAG.
+Verified with **207** test cases across 20 modules (**181/181** audited pass, **178/178** passing in 93.93s), **40/40** Ollama RAG eval (**100.0% Recall@5**, **1.0000 MRR**, **100% tenant isolation**), **8/8** Playwright E2E checks, and Next.js 16 + React 19 console.
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker Compose`
 
 ### 6. [GlamGo — Beauty Retail Marketplace, Instant Booking & Mobile Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
-Full-stack beauty marketplace unifying salon reservations, doorstep services, and curated retail with server-side pricing validation, integer-paise order splitting, and Razorpay HMAC-SHA256 checkout with multi-vendor escrow payouts.
-Architected with deadlock-safe concurrency double-booking prevention (HTTP 409), server-enforced coupon math (10% capped at ₹300), Redis caching, Playwright E2E suites, and live Vercel storefront + Render API deployments.
-**Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite` · `Razorpay` · `Playwright` · `Docker`
+Production multi-vendor beauty marketplace and Capacitor 8 Android/iOS app featuring integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, WhatsApp Cloud API 1-tap login (`X-Hub-Signature-256`), 6-section partner onboarding, Gemini Flash Lite AI Concierge, and single-flight JWT refresh.
+Verified with **61–62** pytest tests across 14–16 suites + **11/11** mobile/UI unit tests, **7.3x** faster warm catalog APIs (`0.30s`), Playwright desktop/mobile E2E (`0` errors, `0px` overflow), GitHub Actions CI + 5-retry Render keep-alive cron, and live Vercel + Render deployments.
+**Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite 7` · `Capacitor 8` · `Razorpay` · `Playwright` · `Docker`
 
 ### 7. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)
 B2B multi-tenant inventory and POS order engine eliminating PostgreSQL `40P01` deadlocks via deterministic `ORDER BY id ASC FOR UPDATE` lock ordering, `stock_quantity >= 0` check constraints, 18% Indian GST bifurcation, and a Three.js 3D warehouse telemetry console.
@@ -155,6 +155,7 @@ Backed by an automated GitHub Actions CI pipeline running Prisma schema migratio
 Academic healthcare redistribution prototype pairing Tesseract.js OCR + Sharp blister-pack intake with a 12-factor clinical eligibility engine, Haversine proximity matching, cryptographic QR tracking, and native SQLite WAL persistence.
 Built with full-stack TypeScript across 15 relational tables with partial unique first-accept concurrency guards (`ux_matches_one_accepted`), immutable audit triggers, Swagger OpenAPI docs, and passing Vitest suites.
 **Stack:** `TypeScript` · `React 18` · `Node.js` · `Express` · `SQLite (WAL)` · `Zod` · `Tesseract.js` · `Vitest`
+
 ---
 
 ## 🏆 Hackathons & Achievements
