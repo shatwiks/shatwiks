@@ -76,15 +76,15 @@ Computer Science & Engineering undergraduate at **Manipal Institute of Technolog
 
 ## 📊 Top Skills (measured from my repos)
 
-*Measured by non-blank lines of code and how many repos use each tool, across 10 public repositories (194k+ lines).*
+*Measured by non-blank lines of code and how many repos use each tool, across 10 public repositories (197k+ lines).*
 
 **Languages**
 
 ```text
-Python      ███████████████████░░░░░░░░░░░░░░░░░░░░░  47.3%  · 91.9k lines · 6 repos
-TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.6%  · 69.2k lines · 9 repos
-CSS         ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.1%  · 15.8k lines · 10 repos
-JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.6%  · 14.7k lines · 6 repos
+Python      ███████████████████░░░░░░░░░░░░░░░░░░░░░  47.2%  · 93.2k lines · 6 repos
+TypeScript  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░  35.1%  · 69.2k lines · 9 repos
+CSS         ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   8.6%  · 17.0k lines · 10 repos
+JavaScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   7.8%  · 15.5k lines · 6 repos
 C++20       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.7%  ·  1.3k lines · 1 repo
 SQL         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.6%  ·  1.2k lines · 8 repos
 ```
@@ -132,8 +132,8 @@ Verified with **207** test cases across 20 modules (**181/181** audited pass, **
 **Stack:** `Python 3.11+` · `FastAPI` · `PostgreSQL 16` · `pgvector` · `Next.js 16` · `React 19` · `SQLAlchemy` · `Docker Compose`
 
 ### 6. [GlamGo — Beauty Retail Marketplace, Instant Booking & Mobile Platform](https://github.com/shatwiks/Glamgo) • [Live Demo](https://glamgo-ricoz.vercel.app/) • [API Docs](https://glamgo-backend-lqn6.onrender.com/docs)
-Production multi-vendor beauty marketplace and Capacitor 8 Android/iOS app featuring integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, WhatsApp Cloud API 1-tap login (`X-Hub-Signature-256`), 6-section partner onboarding, Gemini Flash Lite AI Concierge, and single-flight JWT refresh.
-Verified with **61–62** pytest tests across 14–16 suites + **11/11** mobile/UI unit tests, **7.3x** faster warm catalog APIs (`0.30s`), Playwright desktop/mobile E2E (`0` errors, `0px` overflow), GitHub Actions CI + 5-retry Render keep-alive cron, and live Vercel + Render deployments.
+Production multi-vendor beauty marketplace and Capacitor 8 Android/iOS app featuring integer-paise order splitting, deadlock-safe `FOR UPDATE` stock locks, Razorpay HMAC-SHA256 webhooks, T+7 escrow, WhatsApp Cloud API 1-tap login (`X-Hub-Signature-256`), Gemini Flash Lite AI Concierge, and a 6-module Admin Suite with unified accessible sidebar/drawer navigation.
+Verified with **65/65** backend pytest tests across 15 suites + **11/11** mobile/UI unit tests, **7.3x** faster warm catalog APIs (`0.30s`), Playwright desktop/mobile E2E (`0` errors, `0px` overflow), GitHub Actions CI + 5-retry Render keep-alive cron, and live Vercel + Render deployments.
 **Stack:** `Python` · `FastAPI` · `PostgreSQL 16` · `Redis 7` · `Vite 7` · `Capacitor 8` · `Razorpay` · `Playwright` · `Docker`
 
 ### 7. [StockPulse — Multi-Tenant Inventory & POS Order Engine](https://github.com/shatwiks/StockPulse-Multi-Tenant-Inventory-Order-Engine)

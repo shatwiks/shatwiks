@@ -1,5 +1,22 @@
 # Change Report (`CHANGEREPORT.md`)
 
+## 2027-01-02 02:05 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
+
+### Objective
+Execute the full `github-profile-update` workflow for `https://github.com/shatwiks/shatwiks`: scan all repositories under `shatwiks` via `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed`, sync all non-empty project repos in `scratch/repos` (`git -c core.longpaths=true`), read their Markdown docs, refresh `## 📊 Top Skills` from real code and manifests, update `## 🚀 Featured Projects` in `README.md` while keeping the rest of `README.md` unchanged, and rebase/push to `origin/main`.
+
+### Files Modified
+- **[README.md](README.md)** *(modified)* — Refreshed `## 📊 Top Skills` language percentages and line counts from `scripts/update_readme.py` (`197,486` tracked non-blank lines across `10` public project repos: `Python` `47.2%` / `93.2k`, `TypeScript` `35.1%` / `69.2k`, `CSS` `8.6%` / `17.0k`, `JavaScript` `7.8%` / `15.5k`, `C++20` `0.7%` / `1.3k`, `SQL` `0.6%` / `1.2k`); updated `#6 GlamGo` in `## 🚀 Featured Projects` to reflect the 6-module Admin Suite, unified accessible sidebar/mobile drawer across Admin/Partner Studio/Account, and `65/65` backend pytest tests across 15 suites + `11/11` mobile/UI unit tests, while leaving all other sections unchanged.
+- **[profile/projects-state.json](profile/projects-state.json)** *(modified)* — Updated `Glamgo` SHA (`54d653d129ffbdc43909e78f31d5620f273200c4` -> `a501889f770b5e3c0d435988554b1eb463db2c5a`) across 2 new human commits (`97701eb`, `a501889`) and synced `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` SHA (`350ecc51ad6e441395af5611b8078c11940e93e9` -> `3d19703af312aa8ef23e66634ffd97b1b4f6c57f`) across its two `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes (`02d252f`, `3d19703`), aligning `entries.Glamgo` with `README.md`.
+- **[CHANGEREPORT.md](CHANGEREPORT.md)** *(modified)* — Prepended this dated summary entry.
+
+### Verification Commands & Results
+- **Repository Discovery & Sync:** Queried `https://api.github.com/users/shatwiks/repos?per_page=100&sort=pushed` (`11` public repos returned; `gh` CLI not installed) and cloned all `11` repos into `scratch/repos` using `git -c core.longpaths=true` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never` (`0` empty repos, `0` new repos, `0` deleted repos). Identified `2` new human commits on `Glamgo` (`release/54ba3db`: `97701eb`, `a501889`) and `2` `[skip ci]` `docs/PROJECT_METRICS.md` timestamp refreshes on `PayGuard-AI-Agentic-Payment-Triage-RAG-Engine` (`02d252f`, `3d19703` through `2027-01-01 16:30 UTC` with unchanged metrics: `27,811` source lines, `20` test files, `207` test cases, `18` API route handlers, `6` Alembic migrations); all other `8` project repos matched their recorded SHAs in `profile/projects-state.json`.
+- **Top Skills & Live URL Verification:** Executed `scripts/update_readme.py` (`measure_top_skills` / `render_top_skills`) across all `10` non-empty project repos (`197,486` tracked non-blank lines; `Python`: `93,174` / `47.2%` / `6 repos`, `TypeScript`: `69,227` / `35.1%` / `9 repos`, `CSS`: `16,961` / `8.6%` / `10 repos`, `JavaScript`: `15,489` / `7.8%` / `6 repos`, `C++20`: `1,322` / `0.7%` / `1 repo`, `SQL`: `1,187` / `0.6%` / `8 repos`; `React`: `9`, `Docker`: `9`, `PostgreSQL`: `8`, `FastAPI`: `6`, `Tailwind CSS`: `6`, `GitHub Actions CI`: `6`, `Next.js`: `5`, `Vite`: `5`, `SQLAlchemy`: `5`, `Pydantic`: `5`, `Redis`: `5`, `Express`: `4`, `Alembic`: `4`, `pytest`: `4`, `Zod`: `3`, `pgvector`: `3`, `Three.js`: `2`, `Zustand`: `2`, `Prisma`: `2`, `Vitest`: `2`, `Playwright`: `2`, `SQLite`: `2`, `Terraform`: `2`, `Kubernetes`: `1`, `DuckDB`: `1`). Probed live Vercel deployments (`https://distributed-flash-sale-engine.vercel.app/` -> `200`, `https://glamgo-ricoz.vercel.app/` -> `200`).
+- **JSON Validation, Rebase & Push:** Validated `profile/projects-state.json` JSON syntax, verified `README.md` parity with `render_top_skills` and `render_featured_projects`, committed `README.md`, `profile/projects-state.json`, and `CHANGEREPORT.md` on `main`, and executed `git pull --rebase origin main` + `git push origin main` with `GIT_TERMINAL_PROMPT=0` and `GCM_INTERACTIVE=never`.
+
+---
+
 ## 2027-01-01 02:04 IST — Full `github-profile-update` Pass (`README.md` & `projects-state.json`)
 
 ### Objective
